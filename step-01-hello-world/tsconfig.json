@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    // TypeScript only checks the code; Wrangler (esbuild) bundles it.
+    "noEmit": true,
+    "strict": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "lib": ["ES2022"],
+    // Workers runtime types come from `wrangler types`, not from the DOM lib.
+    "types": ["./worker-configuration.d.ts", "node"]
+  },
+  "include": ["src"]
+}
